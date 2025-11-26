@@ -7,3 +7,23 @@
  * - Dos palabras exactamente iguales no son anagrama.
  */
 
+const anagrama = (word1, word2)=> {
+    
+    const normalizar = (word) => {
+        return word.toLowerCase().split('').sort().join('')
+    }
+    
+    const a = normalizar(word1);
+    const b = normalizar(word2);
+
+    if(a == b){
+        console.log(`"${word1}" y "${word2}" SON ANAGRAMAS`);
+        return true
+    } else {
+        console.log(`"${word1}" y "${word2}" NO SON ANAGRAMAS`);
+        return false
+    }
+};
+
+anagrama("Amor", "Roma");
+anagrama("Mexico", "Merida")
